@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "dictator": {
+      "command": "/Applications/Dictator.app/Contents/Helpers/dictator",
+      "args": ["mcp"],
+      "description": "Telegram Dictator SetupScope stdio MCP server (doctor, VM provision, provider & plugin setup)"
+    }
+  }
+}

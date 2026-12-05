@@ -1,0 +1,7 @@
+{
+  // Telegram Serverless project configuration (core.telegram.org/bots/serverless)
+  "schema": "tgcloud/schema.js",
+  "handlers": "tgcloud/handlers",
+  "endpoints": "tgcloud/endpoints",
+  "lib": "tgcloud/lib"
+}

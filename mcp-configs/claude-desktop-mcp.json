@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dictator": {
+      "command": "/Applications/Dictator.app/Contents/Helpers/dictator",
+      "args": ["mcp"]
+    }
+  }
+}
