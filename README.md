@@ -4,7 +4,7 @@ Production-grade starter kit, macOS preflight verifier, MCP configurations, drop
 
 Built to accompany the 3-part zero-hype engineering breakdown on **[@MakaryProAI](https://www.youtube.com/@MakaryProAI)** ([Full Telegram AI Series Playlist](https://www.youtube.com/playlist?list=PLGI7xGh3EMt4)):
 - **Part 1 (`EN-YT-11`) — LIVE NOW:** [Telegram Dictator Full Guide: Install Traps, VM Architecture & Claude Code](https://youtu.be/l0OYLkp27o4)
-- **Part 2 (`EN-YT-12`) — Premieres Dec 6:** Telegram Serverless (`tgcloud`) + Cocoon TEE GPU Network + 5 Evidence-Backed 2027 Hypotheses
+- **Part 2 (`EN-YT-12`) — PREMIERES DEC 6:** [Telegram's Secret AI Masterplan: $0 Serverless, Cocoon GPUs & 5 Bold 2027 Predictions](https://youtu.be/kF8H1sB-Zto)
 - **Part 3 (`EN-YT-13`) — Coming Soon:** Power-User Playbook (All 33 Built-In Plugins, Loom Live UI Rewriting & Multi-Agent Missions)
 
 ---
