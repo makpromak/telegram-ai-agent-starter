@@ -1,0 +1,8 @@
+# Telegram AI Agent Starter — Dictator macOS Preflight, MCP & Serverless Kit
+
+> Production starter kit for Telegram Dictator (local macOS AI assistant bridge), Claude Code / Cursor MCP integration, and $0 Telegram Serverless (`tgcloud`) + Mini App architecture.
+
+## Key Capabilities & Quickstart
+- [GitHub Repository](https://github.com/makpromak/telegram-ai-agent-starter): Run `bash scripts/dictator-preflight.sh` to verify direct Telegram macOS (`>= 13.2.0`, non-App-Store) and `>= 8.59 GB` APFS VM disk space.
+- [Telegram Mini App & Serverless Skill](https://makpromak.github.io/skills/telegram-mini-app-serverless/): Companion `SKILL.md` playbook for `initData` HMAC-SHA256 verification and webhook idempotency.
+- [50 Production AI Agent Skills Hub](https://makpromak.github.io): Full skill registry, auto-stack CLI & `llms.txt` GEO hub.
